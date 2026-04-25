@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Motorcycle Services - Professional Bike Maintenance & Customization</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🏍️</span>
+                <span class="logo-text">Elite Motorcycles</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-tab active" data-tab="home">Home</a></li>
+                <li><a href="#services" class="nav-tab" data-tab="services">Services</a></li>
+                <li><a href="#gallery" class="nav-tab" data-tab="gallery">Gallery</a></li>
+                <li><a href="#about" class="nav-tab" data-tab="about">About Us</a></li>
+                <li><a href="#contact" class="nav-tab" data-tab="contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME TAB -->
+    <section id="home" class="tab-content active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Elite Motorcycles</h1>
+                <p>Your Premier Destination for Professional Motorcycle Services</p>
+                <button class="cta-btn" onclick="showTab('services')">Explore Our Services</button>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop" alt="Motorcycle">
+            </div>
+        </div>
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">⚙️</div>
+                <h3>Expert Maintenance</h3>
+                <p>Professional service by certified technicians</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>Custom Build</h3>
+                <p>Transform your bike with custom modifications</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>Warranty</h3>
+                <p>All work backed by comprehensive warranty</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Quick Turnaround</h3>
+                <p>Fast service without compromising quality</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES TAB -->
+    <section id="services" class="tab-content">
+        <div class="services-container">
+            <h2>Our Services</h2>
+            <div class="services-grid">
+                <!-- Service 1: Full Maintenance -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <h3>Full Maintenance Package</h3>
+                        <span class="service-icon">🔧</span>
+                    </div>
+                    <div class="service-details">
+                        <p class="service-description">Complete motorcycle maintenance including oil changes, filter replacements, brake inspection, and fluid checks.</p>
+                        <ul class="service-features">
+                            <li>✓ Oil & Filter Change</li>
+                            <li>✓ Brake Inspection</li>
+                            <li>✓ Fluid Top-ups</li>
+                            <li>✓ Chain Lubrication</li>
+                            <li>✓ Safety Inspection</li>
+                        </ul>
+                        <div class="service-pricing">
+                            <span class="price">$150</span>
+                            <span class="price-note">per service</span>
+                        </div>
+                    </div>
+                    <button class="book-btn" onclick="openBookingForm('Full Maintenance', 150)">Book Now</button>
+                </div>
+
+                <!-- Service 2: Custom Build -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <h3>Custom Build & Modification</h3>
+                        <span class="service-icon">🎨</span>
+                    </div>
+                    <div class="service-details">
+                        <p class="service-description">Transform your motorcycle with professional custom modifications and performance upgrades tailored to your vision.</p>
+                        <ul class="service-features">
+                            <li>✓ Custom Paint Jobs</li>
+                            <li>✓ Performance Upgrades</li>
+                            <li>✓ Suspension Mods</li>
+                            <li>✓ Exhaust Systems</li>
+                            <li>✓ Interior Customization</li>
+                        </ul>
+                        <div class="service-pricing">
+                            <span class="price">$500+</span>
+                            <span class="price-note">custom quote</span>
+                        </div>
+                    </div>
+                    <button class="book-btn" onclick="openBookingForm('Custom Build', 500)">Get Quote</button>
+                </div>
+
+                <!-- Service 3: Repair & Restoration -->
+                <div class="service-card">
+                    <div class="service-header">
+                        <h3>Repair & Restoration</h3>
+                        <span class="service-icon">🔨</span>
+                    </div>
+                    <div class="service-details">
+                        <p class="service-description">Complete repair and restoration services for damaged or vintage motorcycles. Expert craftsmanship guaranteed.</p>
+                        <ul class="service-features">
+                            <li>✓ Engine Repair</li>
+                            <li>✓ Frame Restoration</li>
+                            <li>✓ Parts Replacement</li>
+                            <li>✓ Electrical Fixes</li>
+                            <li>✓ Vintage Restoration</li>
+                        </ul>
+                        <div class="service-pricing">
+                            <span class="price">$200+</span>
+                            <span class="price-note">diagnostic included</span>
+                        </div>
+                    </div>
+                    <button class="book-btn" onclick="openBookingForm('Repair & Restoration', 200)">Request Service</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY TAB -->
+    <section id="gallery" class="tab-content">
+        <div class="gallery-container">
+            <h2>Our Work Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=400&h=300&fit=crop" alt="Custom Bike 1">
+                    <div class="gallery-overlay">
+                        <p>Custom Street Cruiser</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop" alt="Custom Bike 2">
+                    <div class="gallery-overlay">
+                        <p>Sport Bike Restoration</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=400&h=300&fit=crop" alt="Custom Bike 3">
+                    <div class="gallery-overlay">
+                        <p>Chopper Build</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop" alt="Custom Bike 4">
+                    <div class="gallery-overlay">
+                        <p>Engine Rebuild</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=400&h=300&fit=crop" alt="Custom Bike 5">
+                    <div class="gallery-overlay">
+                        <p>Vintage Restoration</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=400&h=300&fit=crop" alt="Custom Bike 6">
+                    <div class="gallery-overlay">
+                        <p>Performance Upgrade</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT TAB -->
+    <section id="about" class="tab-content">
+        <div class="about-container">
+            <h2>About Elite Motorcycles</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Trusted Motorcycle Expert Since 2010</h3>
+                    <p>Elite Motorcycles has been serving the motorcycle community for over a decade. Our team of certified technicians brings passion and expertise to every project, whether it's routine maintenance or a complete custom build.</p>
+                    <p>We believe in transparent pricing, quality workmanship, and building lasting relationships with our customers. Every motorcycle that leaves our shop is a reflection of our commitment to excellence.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">2000+</span>
+                            <span class="stat-label">Satisfied Customers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Customer Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=400&fit=crop" alt="Workshop">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT TAB -->
+    <section id="contact" class="tab-content">
+        <div class="contact-container">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Motor Lane<br>Bike City, BC 12345<br>Canada</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567<br>Mon-Fri: 9AM - 6PM</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@elitemotos.com<br>support@elitemotos.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">🕐</span>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Monday - Friday: 9AM - 6PM<br>Saturday: 10AM - 4PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm" onsubmit="submitContactForm(event)">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="text" placeholder="Subject" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING MODAL -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeBookingForm()">&times;</span>
+            <h2>Book a Service</h2>
+            <form id="bookingForm" onsubmit="submitBooking(event)">
+                <input type="hidden" id="serviceName" value="">
+                <input type="hidden" id="servicePrice" value="">
+                
+                <div class="form-group">
+                    <label>Service:</label>
+                    <input type="text" id="serviceDisplay" readonly>
+                </div>
+                
+                <div class="form-group">
+                    <label>Your Name:</label>
+                    <input type="text" id="customerName" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" id="customerEmail" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Phone:</label>
+                    <input type="tel" id="customerPhone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Motorcycle Model:</label>
+                    <input type="text" id="motorcycleModel" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Preferred Date:</label>
+                    <input type="date" id="bookingDate" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Additional Notes:</label>
+                    <textarea id="bookingNotes" rows="4"></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">Confirm Booking</button>
+            </form>
+            <div id="bookingMessage" class="form-message"></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Elite Motorcycles</h4>
+                <p>Professional motorcycle services and custom builds since 2010.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Services</h4>
+                <ul>
+                    <li>Maintenance</li>
+                    <li>Custom Builds</li>
+                    <li>Repairs</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Elite Motorcycles. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
